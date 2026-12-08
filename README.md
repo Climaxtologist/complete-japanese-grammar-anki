@@ -4,6 +4,19 @@
 
 A comprehensive Japanese grammar Anki deck taking learners **from absolute zero to Classical Japanese**, built around **4,822 comprehension cards**, **1,973 collapsible encyclopedic reference sheets**, and **6,070 dual-voice Japanese audio clips**.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="screenshots/anki-pair-ga-wa.png" alt="Contrastive minimal pair card: が vs は" width="100%" /><br/>
+      <sub><strong>Contrastive minimal pair (<code>が vs は</code>):</strong> dual-voice audio, progressive furigana, and concise nuance breakdown.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="screenshots/anki-reference-sheet.png" alt="Collapsible encyclopedic reference sheet expanded on card back" width="100%" /><br/>
+      <sub><strong>Collapsible reference sheet (<code>&lt;details&gt;</code>):</strong> expands with one click on the back of every card.</sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 <a id="english"></a>
@@ -38,6 +51,10 @@ A comprehensive Japanese grammar Anki deck taking learners **from absolute zero 
 - **Dark-Mode Ready & Zero Rōmaji Clutter:** Clean serif typography for Japanese, sans-serif for explanations, automatic light/dark Anki theme support, and kana grammar labels (`V-て`, `A-な`) throughout.
 
 ### Deck Structure (10 Modules, 4,822 Cards)
+
+<p align="center">
+  <img src="screenshots/anki-subdecks.png" alt="Anki 10-module progressive subdeck hierarchy" width="380" />
+</p>
 
 | Subdeck | Focus | Cards |
 |---|---|---:|
