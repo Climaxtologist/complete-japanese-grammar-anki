@@ -1,6 +1,6 @@
-# Complete Japanese Grammar — Anki Deck (EN · IT · ES)
+# Complete Japanese Grammar — Anki Deck (EN · IT · ES · PT)
 
-**[English](#english) · [Italiano](#italiano) · [Español](#espanol)**
+**[English](#english) · [Italiano](#italiano) · [Español](#espanol) · [Português](#portugues)**
 
 A comprehensive Japanese grammar Anki deck taking learners **from absolute zero to Classical Japanese**, built around **4,822 comprehension cards**, **1,973 collapsible encyclopedic reference sheets**, and **6,070 dual-voice Japanese audio clips**.
 
@@ -30,15 +30,16 @@ A comprehensive Japanese grammar Anki deck taking learners **from absolute zero 
 | **English Edition** | American English | 4,822 | 1,973 | 6,070 | ~227 MiB | [**Download `Complete_Japanese_Grammar_EN_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_EN_v1.1.apkg) |
 | **Italian Edition** | Italiano | 4,822 | 1,973 | 6,070 | ~227 MiB | [**Download `Grammatica_giapponese_completa_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Grammatica_giapponese_completa_v1.1.apkg) |
 | **Spanish Edition** | Español | 4,822 | 1,973 | 6,070 | ~227 MiB | [**Download `Gramatica_Japonesa_Completa_ES_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Gramatica_Japonesa_Completa_ES_v1.1.apkg) |
+| **Portuguese Edition** | Português (BR) | 4,822 | 1,973 | 6,070 | ~228 MiB | [**Download `Complete_Japanese_Grammar_PT_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_PT_v1.1.apkg) |
 
-> All three editions use separate Note Model IDs, Deck IDs, and GUID namespaces (`ggc_en`, `ggc`, and `ggc_es` / `1764374101`), so you can safely install and keep all three in the same Anki profile without overwriting anything.
+> All four editions use separate Note Model IDs, Deck IDs, and GUID namespaces (`ggc_en`, `ggc`, `ggc_es` / `1764374101`, and `ggc_pt` / `1765380301`), so you can safely install and keep all four in the same Anki profile without overwriting anything.
 
 ### What's New in `v1.1` & Upgrading from `v1.0`
 
 - **+18 new grammar points** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`) adding **+20 sense cards**, **+14 contrastive minimal pairs** (`+34` new cards total), and **+48 Whisper-verified dual-voice audio clips**.
-- **New Spanish Edition:** Full Spanish deck reviewed, corrected, and brought up to parity with `v1.1`.
+- **New Spanish & Brazilian Portuguese Editions:** Full Spanish (`Gramatica_Japonesa_Completa_ES_v1.1.apkg`) and Brazilian Portuguese (`Complete_Japanese_Grammar_PT_v1.1.apkg`) decks independently audited, corrected, and brought up to full `v1.1` parity.
 - **Furigana-Free Copy-Paste:** Highlight and copy any Japanese example sentence without accidentally copying furigana readings (`<rt>` tags are excluded from selection and stripped on copy across desktop/web).
-- **Safe upgrade from `v1.0`:** All `4,788` `v1.0` GUIDs, Note Model IDs, and Deck IDs are preserved identically in each language. Importing `v1.1` over an existing `v1.0` deck keeps **100% of your review history, intervals, and progress intact** and cleanly adds only the 34 new cards.
+- **Safe upgrade from `v1.0`:** All `4,788` `v1.0` GUIDs, Note Model IDs, and Deck IDs are preserved identically in `EN`, `IT`, and `ES`. Importing `v1.1` over an existing `v1.0` deck keeps **100% of your review history, intervals, and progress intact** and cleanly adds only the 34 new cards.
 
 ### Key Features
 
@@ -72,8 +73,8 @@ A comprehensive Japanese grammar Anki deck taking learners **from absolute zero 
 
 ### Recommended Anki Setup
 
-1. Download `Complete_Japanese_Grammar_EN_v1.1.apkg` (or `Grammatica_giapponese_completa_v1.1.apkg` / `Gramatica_Japonesa_Completa_ES_v1.1.apkg`) and double-click it to import into Anki.
-2. Study from the **parent deck** (`Japanese::Complete Grammar`, `Giapponese::Grammatica completa`, or `Japonés::Gramática completa`): Anki automatically feeds new cards in module order from `01` through `10`, respecting prerequisites and corpus frequency ordering.
+1. Download the `.apkg` for your language and double-click it to import into Anki.
+2. Study from the **parent deck** (`Japanese::Complete Grammar`, `Giapponese::Grammatica completa`, `Japonés::Gramática completa`, or `Japonês::Gramática Completa`): Anki automatically feeds new cards in module order from `01` through `10`, respecting prerequisites and corpus frequency ordering.
 3. In **Deck Options → Display Order**, keep **New card gather order** set to `Deck` and **New card sort order** set to `Order gathered` / `Ascending position`.
 
 ### Originality & Reference Works Consulted
@@ -96,15 +97,16 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 | **Edizione Italiana** | Italiano | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Scarica `Grammatica_giapponese_completa_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Grammatica_giapponese_completa_v1.1.apkg) |
 | **Edizione Inglese** | American English | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Scarica `Complete_Japanese_Grammar_EN_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_EN_v1.1.apkg) |
 | **Edizione Spagnola** | Español | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Scarica `Gramatica_Japonesa_Completa_ES_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Gramatica_Japonesa_Completa_ES_v1.1.apkg) |
+| **Edizione Portoghese** | Português (BR) | 4.822 | 1.973 | 6.070 | ~228 MiB | [**Scarica `Complete_Japanese_Grammar_PT_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_PT_v1.1.apkg) |
 
-> Tutte e tre le edizioni usano Model ID, Deck ID e prefissi GUID separati (`ggc`, `ggc_en` e `ggc_es` / `1764374101`): possono convivere nello stesso profilo Anki senza sovrascriversi.
+> Tutte e quattro le edizioni usano Model ID, Deck ID e prefissi GUID separati (`ggc`, `ggc_en`, `ggc_es` / `1764374101` e `ggc_pt` / `1765380301`): possono convivere nello stesso profilo Anki senza sovrascriversi.
 
 ### Novità nella `v1.1` e aggiornamento da `v1.0`
 
 - **+18 nuovi punti grammaticali** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`) con **+20 carte di senso**, **+14 coppie contrastive** (`+34` carte in totale) e **+48 nuove clip audio** verificate con Whisper ASR.
-- **Nuova edizione spagnola:** mazzo completo in spagnolo revisionato, corretto e allineato alla `v1.1`.
+- **Nuove edizioni spagnola e portoghese (PT-BR):** entrambi i mazzi completi sono stati revisionati, corretti e allineati alla `v1.1`.
 - **Copia-incolla senza furigana:** copiando qualsiasi frase giapponese dalle carte, le letture furigana (`<rt>`) non vengono ricopiate negli appunti.
-- **Aggiornamento sicuro da `v1.0`:** tutti i `4.788` GUID, Model ID e Deck ID della `v1.0` restano identici in ogni lingua. Importando la `v1.1` sopra un mazzo `v1.0` già in uso, **tutti i progressi, gli intervalli e la cronologia di ripasso restano intatti** e vengono aggiunte solo le 34 nuove carte.
+- **Aggiornamento sicuro da `v1.0`:** tutti i `4.788` GUID, Model ID e Deck ID della `v1.0` restano identici (`EN`, `IT`, `ES`). Importando la `v1.1` sopra un mazzo `v1.0` già in uso, **tutti i progressi, gli intervalli e la cronologia di ripasso restano intatti** e vengono aggiunte solo le 34 nuove carte.
 
 ### Caratteristiche principali
 
@@ -145,12 +147,14 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 | **Edición Española** | Español | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Descargar `Gramatica_Japonesa_Completa_ES_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Gramatica_Japonesa_Completa_ES_v1.1.apkg) |
 | **Edición Inglesa** | American English | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Descargar `Complete_Japanese_Grammar_EN_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_EN_v1.1.apkg) |
 | **Edición Italiana** | Italiano | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Descargar `Grammatica_giapponese_completa_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Grammatica_giapponese_completa_v1.1.apkg) |
+| **Edición Portuguesa** | Português (BR) | 4.822 | 1.973 | 6.070 | ~228 MiB | [**Descargar `Complete_Japanese_Grammar_PT_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_PT_v1.1.apkg) |
 
-> Las tres ediciones utilizan Model ID, Deck ID y GUID independientes (`ggc_es` / `1764374101`, `ggc_en` y `ggc`): pueden instalarse juntas en el mismo perfil de Anki sin sobrescribirse.
+> Las cuatro ediciones utilizan Model ID, Deck ID y GUID independientes (`ggc_es` / `1764374101`, `ggc_en`, `ggc` y `ggc_pt` / `1765380301`): pueden instalarse juntas en el mismo perfil de Anki sin sobrescribirse.
 
 ### Novedades en la `v1.1` y actualización desde la `v1.0`
 
 - **+18 nuevos puntos gramaticales** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`) con **+20 tarjetas de acepción**, **+14 pares contrastivos** (`+34` tarjetas nuevas en total) y **+48 clips de audio** verificados con Whisper ASR.
+- **Nuevas ediciones en español y portugués brasileño (PT-BR):** ambos mazos completos han sido auditados, corregidos y alineados con la `v1.1`.
 - **Copia limpia sin furigana:** al seleccionar y copiar cualquier frase en japonés desde las tarjetas, los furigana (`<rt>`) se excluyen automáticamente del portapapeles.
 - **Actualización segura desde la `v1.0`:** los `4.788` GUID, el Model ID y los Deck ID originales se conservan idénticos; al importar la `v1.1` sobre tu mazo `v1.0` en uso, **todo tu historial de repaso e intervalos permanece intacto** y solo se añaden las 34 tarjetas nuevas.
 
@@ -160,6 +164,59 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 - **1.973 fichas enciclopédicas desplegables (`<details>`):** nombre gramatical japonés, formación, acepciones con ejemplos, registro, límites de uso, formas parecidas y enlaces automáticos *Véase también*.
 - **Furigana progresivos + copia sin furigana:** completos en `M0–M2`, calibrados por frecuencia léxica a partir de `M3`, completos siempre en el reverso y excluidos al copiar texto.
 - **6.070 clips de audio a doble voz:** voces neuronales (`ja-JP-NanamiNeural` y `ja-JP-KeitaNeural`) verificadas con Whisper ASR.
+
+---
+
+<a id="portugues"></a>
+
+## Português (BR)
+
+### Downloads diretos (`v1.1`)
+
+| Edição | Idioma | Cartões | Fichas de referência | Clipes de áudio | Tamanho | Download |
+|---|---|---:|---:|---:|---:|---|
+| **Edição em Português** | Português (BR) | 4.822 | 1.973 | 6.070 | ~228 MiB | [**Baixar `Complete_Japanese_Grammar_PT_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_PT_v1.1.apkg) |
+| **Edição em Inglês** | American English | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Baixar `Complete_Japanese_Grammar_EN_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Complete_Japanese_Grammar_EN_v1.1.apkg) |
+| **Edição em Italiano** | Italiano | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Baixar `Grammatica_giapponese_completa_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Grammatica_giapponese_completa_v1.1.apkg) |
+| **Edição em Espanhol** | Español | 4.822 | 1.973 | 6.070 | ~227 MiB | [**Baixar `Gramatica_Japonesa_Completa_ES_v1.1.apkg`**](https://github.com/Climaxtologist/complete-japanese-grammar-anki/releases/latest/download/Gramatica_Japonesa_Completa_ES_v1.1.apkg) |
+
+> Todas as quatro edições usam Model ID, Deck ID e namespaces de GUID independentes (`ggc_pt` / `1765380301`, `ggc_en`, `ggc` e `ggc_es` / `1764374101`), permitindo instalar todas no mesmo perfil do Anki sem conflitos nem sobrescritas.
+
+### Novidades na `v1.1` (Edição em Português Brasileiro)
+
+- **+18 novos pontos gramaticais** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`) com **+20 cartões de sentido**, **+14 pares contrastivos** (`+34` cartões no total) e **+48 novos clipes de áudio** verificados com Whisper ASR.
+- **Edição em Português Brasileiro revisada de ponta a ponta:** explicações adaptadas para falantes de português, todas as **104 tabelas-resumo** traduzidas, nomenclaturas gramaticais localizadas e sincronização completa com o Manual Interativo.
+- **Copiar e colar sem furigana:** ao selecionar e copiar qualquer frase em japonês nos cartões, as leituras em furigana (`<rt>`) são excluídas automaticamente da área de transferência.
+
+### Principais recursos
+
+- **4.822 cartões de compreensão pura (1 cartão por nota):** **3.574** cartões de sentido + **1.248** pares contrastivos lado a lado para distinguir formas parecidas.
+- **1.973 fichas enciclopédicas recolhíveis (`<details>`):** nome gramatical em japonês, regras de formação, todos os sentidos com exemplos, registro, restrições de uso, formas parecidas e remissões automáticas *Ver também*.
+- **Furigana progressivos + cópia limpa:** completos em `M0–M2`, calibrados por frequência lexical a partir de `M3`, completos sempre no verso e removidos ao copiar texto.
+- **6.070 clipes de áudio em duas vozes:** vozes neurais (`ja-JP-NanamiNeural` e `ja-JP-KeitaNeural`) verificadas por Whisper ASR.
+- **Modo escuro e zero rōmaji:** etiquetas gramaticais em kana (`V-て`, `A-な`) e suporte nativo aos temas claro e escuro do Anki.
+
+### Estrutura do baralho (10 módulos, 4.822 cartões)
+
+| Sub-baralho | Conteúdo | Cartões |
+|---|---|---:|
+| `01 · Fundamentos: frases em japonês do zero` | Ordem da frase, cópula, partículas básicas, conjugação, demonstrativos | 123 |
+| `02 · Elementar` | Gramática essencial (JLPT N5) | 407 |
+| `03 · Elementar superior e polidez básica` | JLPT N4 + keigo fundamental | 785 |
+| `04 · Intermediário` | JLPT N3 | 1.157 |
+| `05 · Variedades: dialeto de Kansai e linguagem de papéis` | Dialeto de Kansai e *yakuwarigo* (役割語) | 59 |
+| `06 · Intermediário superior e honoríficos (keigo)` | JLPT N2 + honoríficos formais | 1.119 |
+| `07 · Avançado` | JLPT N1 | 758 |
+| `08 · Escrita formal: notícias, ensaios e prosa oficial` | Ensaios, jornalismo e prosa administrativa além do N1 | 116 |
+| `09 · Japonês literário moderno` | Prosa narrativa e formas clássicas vivas na escrita moderna | 108 |
+| `10 · Japonês clássico` | 文語 e 古文: classes verbais clássicas, auxiliares e 係り結び | 190 |
+| **Total** | | **4.822** |
+
+### Configuração recomendada no Anki
+
+1. Baixe `Complete_Japanese_Grammar_PT_v1.1.apkg` e dê um duplo clique para importar no Anki.
+2. Estude pelo **baralho principal** (`Japonês::Gramática Completa`): o Anki entrega os cartões novos em ordem progressiva do módulo `01` ao `10`.
+3. Em **Opções do baralho → Ordem de exibição**, mantenha a coleta em `Baralho` (*Deck*) e a ordenação em `Ordem de coleta` / `Posição crescente`.
 
 ---
 
