@@ -204,7 +204,7 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 ### Novidades na `v1.1` (Edição em Português Brasileiro)
 
 - **+18 novos pontos gramaticais** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`) com **+20 cartões de sentido**, **+14 pares contrastivos** (`+34` cartões no total) e **+48 novos clipes de áudio** verificados com Whisper ASR.
-- **Edição PT-BR totalmente revisada:** explicações adaptadas para falantes de português, todas as **104 tabelas-resumo** traduzidas, nomenclaturas gramaticais localizadas e sincronização completa com o Manual Interativo.
+- **Edição em Português Brasileiro revisada de ponta a ponta:** explicações adaptadas para falantes de português, todas as **104 tabelas-resumo** traduzidas, nomenclaturas gramaticais localizadas e sincronização completa com o Manual Interativo.
 - **Copiar e colar sem furigana:** ao selecionar e copiar qualquer frase em japonês nos cartões, as leituras em furigana (`<rt>`) são excluídas automaticamente da área de transferência.
 
 ### Principais recursos
