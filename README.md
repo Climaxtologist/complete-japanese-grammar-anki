@@ -4,6 +4,9 @@
 
 A comprehensive Japanese grammar Anki deck taking learners **from absolute zero to Classical Japanese**, built around **4,822 comprehension cards**, **1,973 collapsible encyclopedic reference sheets**, and **6,070 dual-voice Japanese audio clips**.
 
+> [!NOTE]
+> **Agentic AI Creation & Accuracy Disclaimer:** This project was designed, authored, localized, and audited using **agentic AI systems**. Although the grammar inventory, cross-checks, and reviews were grounded in rigorous, authoritative Japanese reference works, **100% linguistic or translation accuracy cannot be guaranteed**. See the methodology & disclaimer section below in your language, and feel free to open an Issue if you spot an error.
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -77,9 +80,13 @@ A comprehensive Japanese grammar Anki deck taking learners **from absolute zero 
 2. Study from the **parent deck** (`Japanese::Complete Grammar`, `Giapponese::Grammatica completa`, `Japonés::Gramática completa`, or `Japonês::Gramática Completa`): Anki automatically feeds new cards in module order from `01` through `10`, respecting prerequisites and corpus frequency ordering.
 3. In **Deck Options → Display Order**, keep **New card gather order** set to `Deck` and **New card sort order** set to `Order gathered` / `Ascending position`.
 
-### Originality & Reference Works Consulted
+### Originality, Agentic Creation & Accuracy Disclaimer
 
-All example sentences, translations, explanations, and reference sheets are **100% original**—written from scratch with zero copied sentences or explanations from third-party books or websites.
+> [!IMPORTANT]
+> **Created with agentic AI systems — no guarantee of 100% accuracy.**
+> This Anki deck (across all four language editions) was designed, authored, localized, audited, and assembled using **agentic AI systems**. Although the grammar inventory, explanations, and multi-pass reviews were grounded in rigorous, authoritative Japanese grammar reference works, **we cannot guarantee 100% linguistic, grammatical, or translation accuracy**: subtle errors, edge-case inaccuracies, or slightly unnatural phrasing may still occur. Please use this deck as a structured study aid alongside native input and primary reference works, and open a [GitHub Issue](https://github.com/Climaxtologist/complete-japanese-grammar-anki/issues) if you spot anything that should be corrected.
+
+All example sentences, translations, explanations, and reference sheets are **100% original**—written from scratch without copying sentences or explanations from third-party books or websites.
 
 The grammar inventory and cross-checks were compiled against [Bee's Ultimate Grammar Dictionary](https://github.com/bee-san/bees-ultimate-grammar-dictionary) (rev. `2026.11.30.2`, index & cross-reference across 17 reference works):
 *IMABI, Bunpro, 絵でわかる日本語, 日本語文型辞典 (and its English edition), NINJAL 日本語文型データベース, 毎日のんびり日本語教師, AIUEO, どんなときどう使う, A Dictionary of Basic / Intermediate / Advanced Japanese Grammar (DoJG), 文法, 日本語NET, Yokubi, くらべてわかる日本語表現文型辞典, 日本語の森 JLPT この一冊で合格する, くらべてわかる てにをは日本語助詞辞典, and All About Particles (Naoko Chino).*
@@ -134,6 +141,12 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 | `10 · Giapponese classico` | 文語 e 古文: basi verbali, ausiliari classici, 係り結び | 190 |
 | **Totale** | | **4.822** |
 
+### Metodologia, creazione con sistemi agentici e nota sull'accuratezza
+
+> [!IMPORTANT]
+> **Progetto realizzato con sistemi agentici — correttezza al 100% non garantita.**
+> Questo mazzo Anki (in tutte e quattro le edizioni linguistiche) è stato progettato, redatto, adattato, revisionato e assemblato mediante **sistemi agentici di intelligenza artificiale**. Sebbene l'inventario grammaticale, le verifiche incrociate e gli audit siano basati su **fonti e opere di riferimento rigorose** (tra cui *Bee's Ultimate Grammar Dictionary*, incrociato su 17 testi autorevoli come *DoJG*, *日本語文型辞典*, *NINJAL*, *IMABI* e *どんなときどう使う*), **non possiamo garantire la correttezza al 100%** di ogni esempio, sfumatura grammaticale o traduzione. Ti invitiamo a usare il mazzo con spirito critico accanto a input nativi e manuali di riferimento, e a segnalare eventuali inesattezze aprendo una [Issue su GitHub](https://github.com/Climaxtologist/complete-japanese-grammar-anki/issues).
+
 ---
 
 <a id="espanol"></a>
@@ -165,6 +178,12 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 - **Furigana progresivos + copia sin furigana:** completos en `M0–M2`, calibrados por frecuencia léxica a partir de `M3`, completos siempre en el reverso y excluidos al copiar texto.
 - **6.070 clips de audio a doble voz:** voces neuronales (`ja-JP-NanamiNeural` y `ja-JP-KeitaNeural`) verificadas con Whisper ASR.
 
+### Metodología, creación con sistemas agénticos y aviso de precisión
+
+> [!IMPORTANT]
+> **Proyecto creado con sistemas agénticos — no se garantiza una exactitud del 100 %.**
+> Este mazo de Anki (en sus cuatro ediciones lingüísticas) ha sido diseñado, redactado, adaptado, auditado y ensamblado mediante **sistemas agénticos de inteligencia artificial**. Aunque el inventario gramatical, las comprobaciones cruzadas y las revisiones se han basado en **obras y recursos de referencia rigurosos** (incluido *Bee's Ultimate Grammar Dictionary*, contrastado con 17 obras reconocidas como *DoJG*, *日本語文型辞典*, *NINJAL*, *IMABI* o *どんなときどう使う*), **no podemos garantizar una corrección del 100 %** en cada ejemplo, matiz gramatical o traducción. Recomendamos usarlo como apoyo estructurado junto con contenido nativo y manuales de referencia, y abrir un [Issue en GitHub](https://github.com/Climaxtologist/complete-japanese-grammar-anki/issues) si detectas algún error.
+
 ---
 
 <a id="portugues"></a>
@@ -185,7 +204,7 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 ### Novidades na `v1.1` (Edição em Português Brasileiro)
 
 - **+18 novos pontos gramaticais** (`かね`, `たくても`, `お越しになる`, `てございます`, `を最後に`, `漬け`, `ものかどうか`, `なんてものではない`, `ないのって`, `は否めない`, `を尻目に`, `ともつかない`, `もなにもあったものではない`, `ではなくてなんだろう`, `ほどに`, `へと`, `をも`, `なぞ`) com **+20 cartões de sentido**, **+14 pares contrastivos** (`+34` cartões no total) e **+48 novos clipes de áudio** verificados com Whisper ASR.
-- **Edição em Português Brasileiro revisada de ponta a ponta:** explicações adaptadas para falantes de português, todas as **104 tabelas-resumo** traduzidas, nomenclaturas gramaticais localizadas e sincronização completa com o Manual Interativo.
+- **Edição PT-BR totalmente revisada:** explicações adaptadas para falantes de português, todas as **104 tabelas-resumo** traduzidas, nomenclaturas gramaticais localizadas e sincronização completa com o Manual Interativo.
 - **Copiar e colar sem furigana:** ao selecionar e copiar qualquer frase em japonês nos cartões, as leituras em furigana (`<rt>`) são excluídas automaticamente da área de transferência.
 
 ### Principais recursos
@@ -217,6 +236,12 @@ The grammar inventory and cross-checks were compiled against [Bee's Ultimate Gra
 1. Baixe `Complete_Japanese_Grammar_PT_v1.1.apkg` e dê um duplo clique para importar no Anki.
 2. Estude pelo **baralho principal** (`Japonês::Gramática Completa`): o Anki entrega os cartões novos em ordem progressiva do módulo `01` ao `10`.
 3. Em **Opções do baralho → Ordem de exibição**, mantenha a coleta em `Baralho` (*Deck*) e a ordenação em `Ordem de coleta` / `Posição crescente`.
+
+### Metodologia, criação com sistemas agênticos e aviso de precisão
+
+> [!IMPORTANT]
+> **Projeto criado com sistemas agênticos — não garantimos 100% de precisão.**
+> Este baralho do Anki (em todas as quatro edições de idioma) foi projetado, redigido, adaptado, auditado e montado com o uso de **sistemas agênticos de inteligência artificial**. Embora o inventário gramatical, as verificações cruzadas e as revisões tenham sido fundamentados em **obras e recursos de referência rigorosos** (incluindo *Bee's Ultimate Grammar Dictionary*, cruzado com 17 referências consolidadas como *DoJG*, *日本語文型辞典*, *NINJAL*, *IMABI* e *どんなときどう使う*), **não podemos garantir 100% de exatidão** em todos os exemplos, nuances gramaticais ou traduções. Recomendamos utilizá-lo como ferramenta estruturada de estudo em conjunto com material nativo e gramáticas de referência, e abrir uma [Issue no GitHub](https://github.com/Climaxtologist/complete-japanese-grammar-anki/issues) caso encontre algum erro.
 
 ---
 
